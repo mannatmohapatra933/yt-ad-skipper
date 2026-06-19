@@ -1,0 +1,40 @@
+body {
+    width: 220px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #181818;
+    color: #ffffff;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+h2 {
+    font-size: 16px;
+    margin: 0;
+    color: #ff0000;
+    text-align: center;
+}
+
+.stats-box {
+    background: #282828;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.stats-box p {
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.control-group {
+    font-size: 13px;
+    border-top: 1px solid #383838;
+    padding-top: 10px;
+}
